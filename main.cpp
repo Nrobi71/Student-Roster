@@ -12,17 +12,17 @@ void courseHeader() {
 	cout << "Scripting and Programming - Applications - C867" << endl;
 	cout << "Language: C++" << endl;
 	cout << "Name: Nyssa Robinson" << endl;
-	cout << "Student ID: #000916880" << endl << endl;
+	cout << endl;
 }
 
 int main() {
 	const int ROSTER_SIZE = 5;
 	const string studentData[5] =
-	{ "A1,John,Smith,John1989@gm ail.com,20,30,35,40,SECURITY",
-	"A2,Suzan,Erickson,Erickson_1990@gmailcom,19,50,30,40,NETWORK",
-	"A3,Jack,Napoli,The_lawyer99yahoo.com,19,20,40,33,SOFTWARE",
-	"A4,Erin,Black,Erin.black@comcast.net,22,50,58,40,SECURITY",
-	"A5,Nyssa,Robinson,nrobi71@wgu.edu,30,14,20,45,SOFTWARE" }; /* << A. Modify the “studentData Table”
+	{ "A1,Alex,Sample,alex@exa mple.com,20,30,35,40,SECURITY",
+	"A2,Blair,Sample,blair@examplecom,19,50,30,40,NETWORK",
+	"A3,Casey,Sample,caseyexample.com,19,20,40,33,SOFTWARE",
+	"A4,Drew,Sample,drew@example.com,22,50,58,40,SECURITY",
+	"A5,Demo,Student,demo.student@example.com,25,14,20,45,SOFTWARE" }; /* << A. Modify the â€œstudentData Tableâ€
 	to include your personal information as the last item. */
 
 	DegreeProgram degreeProgram;
